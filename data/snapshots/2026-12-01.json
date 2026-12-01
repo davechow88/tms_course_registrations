@@ -1,12 +1,12 @@
 {
- "snapshot_at": "2026-12-01T08:24:00+08:00",
+ "snapshot_at": "2026-12-01T19:59:00+08:00",
  "source": "https://tms.ktree.com.sg/CourseSchedule/Index",
- "count": 147,
- "places_total": 2019,
- "fully_booked": 11,
+ "count": 149,
+ "places_total": 1885,
+ "fully_booked": 8,
  "rows": [
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-11-30|2026-12-02",
    "code": "PRSF",
@@ -19,7 +19,7 @@
    "places": 4
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PSDLF|Day|2026-11-30|2026-12-02",
    "code": "PSDLF",
@@ -32,7 +32,7 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2026-11-30|2026-12-02",
    "code": "XRAY",
@@ -45,7 +45,7 @@
    "places": 1
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2026-12-01|2026-12-04",
    "code": "PGPS,OBSE",
@@ -55,10 +55,10 @@
    "start": "2026-12-01",
    "end": "2026-12-04",
    "remarks": "-",
-   "places": 6
+   "places": 7
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Evening|2026-12-01|2026-12-05",
    "code": "OBSE",
@@ -71,7 +71,7 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-01|2026-12-03",
    "code": "OBSE",
@@ -81,10 +81,10 @@
    "start": "2026-12-01",
    "end": "2026-12-03",
    "remarks": "-",
-   "places": 0
+   "places": 4
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-01|2026-12-03",
    "code": "PRSF",
@@ -94,10 +94,10 @@
    "start": "2026-12-01",
    "end": "2026-12-03",
    "remarks": "-",
-   "places": 0
+   "places": 5
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MRSO|Day|2026-12-02|2026-12-04",
    "code": "MRSO",
@@ -107,10 +107,10 @@
    "start": "2026-12-02",
    "end": "2026-12-04",
    "remarks": "-",
-   "places": 8
+   "places": 7
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-03|2026-12-05",
    "code": "PRSF",
@@ -123,7 +123,7 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2026-12-03|2026-12-05",
    "code": "MDCTB",
@@ -136,7 +136,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "SUP|Day|2026-12-03|2026-12-05",
    "code": "SUP",
@@ -149,7 +149,7 @@
    "places": 7
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2026-12-04|2026-12-05",
    "code": "RTT",
@@ -159,10 +159,10 @@
    "start": "2026-12-04",
    "end": "2026-12-05",
    "remarks": "Express",
-   "places": 13
+   "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-04|2026-12-06",
    "code": "OBSE",
@@ -175,7 +175,7 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2026-12-04|2026-12-06",
    "code": "CCTC",
@@ -185,10 +185,10 @@
    "start": "2026-12-04",
    "end": "2026-12-06",
    "remarks": "-",
-   "places": 9
+   "places": 3
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PMRDCCC|Day|2026-12-05|2026-12-06",
    "code": "PMRDCCC",
@@ -201,7 +201,7 @@
    "places": 10
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PPPS|Day|2026-12-05|2026-12-06",
    "code": "PPPS",
@@ -214,7 +214,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PI|Day|2026-12-07|2026-12-11",
    "code": "PI",
@@ -227,7 +227,7 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "ISP|Day|2026-12-07|2026-12-09",
    "code": "ISP",
@@ -240,7 +240,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2026-12-07|2026-12-09",
    "code": "CCTC",
@@ -253,7 +253,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-07|2026-12-09",
    "code": "OBSE",
@@ -266,7 +266,7 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2026-12-07|2026-12-10",
    "code": "PGPS,OBSE",
@@ -276,10 +276,10 @@
    "start": "2026-12-07",
    "end": "2026-12-10",
    "remarks": "-",
-   "places": 11
+   "places": 10
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Evening|2026-12-07|2026-12-12",
    "code": "HSIS",
@@ -292,7 +292,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-07|2026-12-09",
    "code": "PRSF",
@@ -302,10 +302,10 @@
    "start": "2026-12-07",
    "end": "2026-12-09",
    "remarks": "-",
-   "places": 10
+   "places": 1
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-08|2026-12-10",
    "code": "OBSE",
@@ -315,10 +315,10 @@
    "start": "2026-12-08",
    "end": "2026-12-10",
    "remarks": "-",
-   "places": 18
+   "places": 6
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-08|2026-12-10",
    "code": "PRSF",
@@ -331,7 +331,7 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2026-12-08|2026-12-11",
    "code": "HSIS",
@@ -341,10 +341,10 @@
    "start": "2026-12-08",
    "end": "2026-12-11",
    "remarks": "-",
-   "places": 8
+   "places": 4
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2026-12-09|2026-12-11",
    "code": "PAPP",
@@ -354,10 +354,10 @@
    "start": "2026-12-09",
    "end": "2026-12-11",
    "remarks": "-",
-   "places": 0
+   "places": 2
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-09|2026-12-11",
    "code": "PRSF",
@@ -367,10 +367,10 @@
    "start": "2026-12-09",
    "end": "2026-12-11",
    "remarks": "-",
-   "places": 0
+   "places": 1
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2026-12-10|2026-12-12",
    "code": "XRAY",
@@ -380,10 +380,10 @@
    "start": "2026-12-10",
    "end": "2026-12-12",
    "remarks": "Express",
-   "places": 12
+   "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-10|2026-12-12",
    "code": "OBSE",
@@ -396,7 +396,7 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2026-12-10|2026-12-12",
    "code": "RTT",
@@ -409,7 +409,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-11|2026-12-13",
    "code": "PRSF",
@@ -422,7 +422,7 @@
    "places": 1
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2026-12-12|2026-12-13",
    "code": "MDCTB",
@@ -432,10 +432,10 @@
    "start": "2026-12-12",
    "end": "2026-12-13",
    "remarks": "Weekend Express",
-   "places": 12
+   "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSSV|Day|2026-12-12|2026-12-13",
    "code": "CSSSV",
@@ -448,7 +448,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2026-12-12|2026-12-13",
    "code": "CSSPB",
@@ -461,7 +461,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2026-12-14|2026-12-16",
    "code": "PAPP",
@@ -471,10 +471,10 @@
    "start": "2026-12-14",
    "end": "2026-12-16",
    "remarks": "-",
-   "places": 18
+   "places": 16
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PMRDCCC|Day|2026-12-14|2026-12-15",
    "code": "PMRDCCC",
@@ -487,7 +487,7 @@
    "places": 4
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2026-12-14|2026-12-16",
    "code": "XRAY",
@@ -497,10 +497,10 @@
    "start": "2026-12-14",
    "end": "2026-12-16",
    "remarks": "Express",
-   "places": 6
+   "places": 2
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-14|2026-12-16",
    "code": "OBSE",
@@ -510,10 +510,10 @@
    "start": "2026-12-14",
    "end": "2026-12-16",
    "remarks": "-",
-   "places": 7
+   "places": 1
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2026-12-14|2026-12-16",
    "code": "PGPS,OBSE",
@@ -526,7 +526,20 @@
    "places": 8
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
+   "snapshot_date": "2026-12-01",
+   "session": "PRSF|Day|2026-12-14|2026-12-16",
+   "code": "PRSF",
+   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
+   "level": "Senior Security Officer Courses (SSO)",
+   "timing": "Day",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "remarks": "-",
+   "places": 13
+  },
+  {
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Evening|2026-12-15|2026-12-19",
    "code": "RTT",
@@ -539,7 +552,7 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2026-12-15|2026-12-17",
    "code": "RTT",
@@ -549,10 +562,10 @@
    "start": "2026-12-15",
    "end": "2026-12-17",
    "remarks": "-",
-   "places": 11
+   "places": 10
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-15|2026-12-17",
    "code": "PRSF",
@@ -565,7 +578,20 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
+   "snapshot_date": "2026-12-01",
+   "session": "OBSE|Day|2026-12-15|2026-12-17",
+   "code": "OBSE",
+   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2026-12-15",
+   "end": "2026-12-17",
+   "remarks": "-",
+   "places": 13
+  },
+  {
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2026-12-16|2026-12-18",
    "code": "MDCTB",
@@ -578,7 +604,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-16|2026-12-18",
    "code": "PRSF",
@@ -588,10 +614,10 @@
    "start": "2026-12-16",
    "end": "2026-12-18",
    "remarks": "-",
-   "places": 12
+   "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "DSE|Day|2026-12-17|2026-12-19",
    "code": "DSE",
@@ -604,7 +630,7 @@
    "places": 7
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "AASR|Day|2026-12-17|2026-12-19",
    "code": "AASR",
@@ -617,7 +643,7 @@
    "places": 6
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2026-12-17|2026-12-19",
    "code": "CCTC",
@@ -627,10 +653,10 @@
    "start": "2026-12-17",
    "end": "2026-12-19",
    "remarks": "-",
-   "places": 14
+   "places": 10
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2026-12-17|2026-12-19",
    "code": "HSIS",
@@ -640,10 +666,10 @@
    "start": "2026-12-17",
    "end": "2026-12-19",
    "remarks": "Express",
-   "places": 14
+   "places": 16
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-17|2026-12-19",
    "code": "OBSE",
@@ -653,10 +679,10 @@
    "start": "2026-12-17",
    "end": "2026-12-19",
    "remarks": "-",
-   "places": 9
+   "places": 2
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2026-12-18|2026-12-19",
    "code": "CSSPB",
@@ -666,10 +692,10 @@
    "start": "2026-12-18",
    "end": "2026-12-19",
    "remarks": "-",
-   "places": 16
+   "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "IIMP|Day|2026-12-18|2026-12-18",
    "code": "IIMP",
@@ -682,7 +708,7 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-19|2026-12-20",
    "code": "PRSF",
@@ -695,7 +721,7 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "COBD|Day|2026-12-19|2026-12-20",
    "code": "COBD",
@@ -708,7 +734,7 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "ISP|Day|2026-12-21|2026-12-23",
    "code": "ISP",
@@ -721,7 +747,7 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2026-12-21|2026-12-22",
    "code": "CSSPB",
@@ -731,10 +757,10 @@
    "start": "2026-12-21",
    "end": "2026-12-22",
    "remarks": "-",
-   "places": 14
+   "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2026-12-21|2026-12-23",
    "code": "XRAY",
@@ -747,7 +773,7 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-21|2026-12-23",
    "code": "OBSE",
@@ -757,10 +783,10 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "remarks": "-",
-   "places": 13
+   "places": 7
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2026-12-21|2026-12-24",
    "code": "PGPS,OBSE",
@@ -773,7 +799,7 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2026-12-21|2026-12-23",
    "code": "MDCTB",
@@ -786,7 +812,7 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-22|2026-12-24",
    "code": "PRSF",
@@ -796,10 +822,10 @@
    "start": "2026-12-22",
    "end": "2026-12-24",
    "remarks": "-",
-   "places": 13
+   "places": 8
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2026-12-22|2026-12-24",
    "code": "HSIS",
@@ -812,7 +838,7 @@
    "places": 17
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2026-12-23|2026-12-26",
    "code": "PAPP",
@@ -825,7 +851,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "SUP|Day|2026-12-24|2026-12-27",
    "code": "SUP",
@@ -838,7 +864,7 @@
    "places": 10
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2026-12-26|2026-12-27",
    "code": "MDCTB",
@@ -851,7 +877,7 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2026-12-26|2026-12-27",
    "code": "RTT",
@@ -864,7 +890,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2026-12-28|2026-12-30",
    "code": "PRSF",
@@ -874,10 +900,10 @@
    "start": "2026-12-28",
    "end": "2026-12-30",
    "remarks": "-",
-   "places": 14
+   "places": 9
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2026-12-28|2026-12-31",
    "code": "HSIS",
@@ -890,7 +916,7 @@
    "places": 17
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PSDLF|Day|2026-12-28|2026-12-30",
    "code": "PSDLF",
@@ -903,7 +929,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2026-12-28|2026-12-30",
    "code": "XRAY",
@@ -916,7 +942,7 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PHVSS|Day|2026-12-28|2026-12-31",
    "code": "PHVSS",
@@ -929,7 +955,7 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2026-12-29|2026-12-31",
    "code": "PGPS,OBSE",
@@ -942,7 +968,7 @@
    "places": 17
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2026-12-29|2026-12-31",
    "code": "OBSE",
@@ -952,10 +978,10 @@
    "start": "2026-12-29",
    "end": "2026-12-31",
    "remarks": "-",
-   "places": 12
+   "places": 7
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PPPS|Day|2026-12-30|2026-12-31",
    "code": "PPPS",
@@ -968,7 +994,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2026-12-30|2026-12-31",
    "code": "CSSPB",
@@ -981,7 +1007,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2027-01-02|2027-01-03",
    "code": "RTT",
@@ -994,7 +1020,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PMRDCCC|Day|2027-01-02|2027-01-03",
    "code": "PMRDCCC",
@@ -1007,7 +1033,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "ISP|Day|2027-01-04|2027-01-06",
    "code": "ISP",
@@ -1020,7 +1046,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2027-01-04|2027-01-06",
    "code": "CCTC",
@@ -1033,7 +1059,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PI|Day|2027-01-04|2027-01-08",
    "code": "PI",
@@ -1046,7 +1072,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2027-01-04|2027-01-07",
    "code": "PGPS,OBSE",
@@ -1059,7 +1085,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-04|2027-01-06",
    "code": "OBSE",
@@ -1069,10 +1095,10 @@
    "start": "2027-01-04",
    "end": "2027-01-06",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2027-01-04|2027-01-05",
    "code": "MDCTB",
@@ -1085,7 +1111,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Evening|2027-01-04|2027-01-09",
    "code": "HSIS",
@@ -1098,7 +1124,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2027-01-05|2027-01-08",
    "code": "HSIS",
@@ -1111,7 +1137,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-05|2027-01-07",
    "code": "PRSF",
@@ -1121,10 +1147,10 @@
    "start": "2027-01-05",
    "end": "2027-01-07",
    "remarks": "-",
-   "places": 17
+   "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2027-01-06|2027-01-08",
    "code": "PAPP",
@@ -1137,7 +1163,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2027-01-07|2027-01-09",
    "code": "XRAY",
@@ -1150,7 +1176,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-07|2027-01-09",
    "code": "PRSF",
@@ -1160,10 +1186,10 @@
    "start": "2027-01-07",
    "end": "2027-01-09",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "AASR|Day|2027-01-07|2027-01-09",
    "code": "AASR",
@@ -1176,7 +1202,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2027-01-07|2027-01-09",
    "code": "RTT",
@@ -1189,7 +1215,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-08|2027-01-10",
    "code": "OBSE",
@@ -1199,10 +1225,10 @@
    "start": "2027-01-08",
    "end": "2027-01-10",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "IIMP|Day|2027-01-08|2027-01-08",
    "code": "IIMP",
@@ -1215,7 +1241,7 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSSV|Day|2027-01-09|2027-01-10",
    "code": "CSSSV",
@@ -1228,7 +1254,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2027-01-09|2027-01-10",
    "code": "CSSPB",
@@ -1241,7 +1267,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2027-01-11|2027-01-13",
    "code": "XRAY",
@@ -1254,7 +1280,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2027-01-11|2027-01-13",
    "code": "PAPP",
@@ -1267,7 +1293,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PSDLF|Day|2027-01-11|2027-01-13",
    "code": "PSDLF",
@@ -1280,7 +1306,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PMRDCCC|Day|2027-01-11|2027-01-12",
    "code": "PMRDCCC",
@@ -1293,7 +1319,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-11|2027-01-13",
    "code": "OBSE",
@@ -1303,10 +1329,10 @@
    "start": "2027-01-11",
    "end": "2027-01-13",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2027-01-11|2027-01-13",
    "code": "PGPS,OBSE",
@@ -1319,7 +1345,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Evening|2027-01-12|2027-01-16",
    "code": "RTT",
@@ -1332,7 +1358,7 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2027-01-12|2027-01-14",
    "code": "RTT",
@@ -1345,7 +1371,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-12|2027-01-14",
    "code": "PRSF",
@@ -1355,10 +1381,10 @@
    "start": "2027-01-12",
    "end": "2027-01-14",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2027-01-13|2027-01-15",
    "code": "MDCTB",
@@ -1371,7 +1397,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-13|2027-01-15",
    "code": "OBSE",
@@ -1381,10 +1407,10 @@
    "start": "2027-01-13",
    "end": "2027-01-15",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2027-01-14|2027-01-16",
    "code": "HSIS",
@@ -1397,7 +1423,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "SUP|Day|2027-01-14|2027-01-16",
    "code": "SUP",
@@ -1410,7 +1436,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "DSE|Day|2027-01-14|2027-01-16",
    "code": "DSE",
@@ -1423,7 +1449,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2027-01-14|2027-01-16",
    "code": "CCTC",
@@ -1436,7 +1462,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2027-01-15|2027-01-16",
    "code": "CSSPB",
@@ -1449,7 +1475,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PPPS|Day|2027-01-16|2027-01-17",
    "code": "PPPS",
@@ -1462,7 +1488,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-16|2027-01-17",
    "code": "PRSF",
@@ -1472,10 +1498,10 @@
    "start": "2027-01-16",
    "end": "2027-01-17",
    "remarks": "Weekend Express",
-   "places": 20
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2027-01-18|2027-01-20",
    "code": "MDCTB",
@@ -1488,7 +1514,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2027-01-18|2027-01-21",
    "code": "PGPS,OBSE",
@@ -1501,7 +1527,7 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2027-01-18|2027-01-19",
    "code": "CSSPB",
@@ -1514,7 +1540,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2027-01-18|2027-01-20",
    "code": "XRAY",
@@ -1527,7 +1553,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "ISP|Day|2027-01-18|2027-01-20",
    "code": "ISP",
@@ -1540,7 +1566,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Evening|2027-01-18|2027-01-23",
    "code": "PGPS,OBSE",
@@ -1553,7 +1579,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2027-01-19|2027-01-20",
    "code": "RTT",
@@ -1566,7 +1592,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-19|2027-01-21",
    "code": "OBSE",
@@ -1576,10 +1602,10 @@
    "start": "2027-01-19",
    "end": "2027-01-21",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MRSO|Day|2027-01-20|2027-01-22",
    "code": "MRSO",
@@ -1592,7 +1618,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2027-01-20|2027-01-22",
    "code": "CCTC",
@@ -1602,10 +1628,10 @@
    "start": "2027-01-20",
    "end": "2027-01-22",
    "remarks": "-",
-   "places": 19
+   "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2027-01-20|2027-01-22",
    "code": "PAPP",
@@ -1618,7 +1644,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-21|2027-01-23",
    "code": "OBSE",
@@ -1628,10 +1654,10 @@
    "start": "2027-01-21",
    "end": "2027-01-23",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2027-01-21|2027-01-24",
    "code": "HSIS",
@@ -1644,7 +1670,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-21|2027-01-23",
    "code": "PRSF",
@@ -1654,10 +1680,10 @@
    "start": "2027-01-21",
    "end": "2027-01-23",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "COBD|Day|2027-01-22|2027-01-23",
    "code": "COBD",
@@ -1670,7 +1696,7 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2027-01-23|2027-01-24",
    "code": "CSSPB",
@@ -1683,7 +1709,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2027-01-23|2027-01-24",
    "code": "MDCTB",
@@ -1696,7 +1722,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-25|2027-01-27",
    "code": "PRSF",
@@ -1706,10 +1732,10 @@
    "start": "2027-01-25",
    "end": "2027-01-27",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "SUP|Day|2027-01-25|2027-01-27",
    "code": "SUP",
@@ -1722,7 +1748,7 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "HSIS|Day|2027-01-25|2027-01-27",
    "code": "HSIS",
@@ -1735,7 +1761,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PHVSS|Day|2027-01-25|2027-01-28",
    "code": "PHVSS",
@@ -1748,7 +1774,7 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PAPP|Day|2027-01-25|2027-01-27",
    "code": "PAPP",
@@ -1761,7 +1787,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CCTC|Day|2027-01-25|2027-01-27",
    "code": "CCTC",
@@ -1774,7 +1800,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-26|2027-01-28",
    "code": "OBSE",
@@ -1784,10 +1810,10 @@
    "start": "2027-01-26",
    "end": "2027-01-28",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PGPS,OBSE|Day|2027-01-26|2027-01-28",
    "code": "PGPS,OBSE",
@@ -1800,7 +1826,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PRSF|Day|2027-01-27|2027-01-29",
    "code": "PRSF",
@@ -1810,10 +1836,10 @@
    "start": "2027-01-27",
    "end": "2027-01-29",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "MDCTB|Day|2027-01-28|2027-01-30",
    "code": "MDCTB",
@@ -1826,7 +1852,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-28|2027-01-30",
    "code": "OBSE",
@@ -1836,10 +1862,10 @@
    "start": "2027-01-28",
    "end": "2027-01-30",
    "remarks": "-",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "PSDLF|Day|2027-01-28|2027-01-30",
    "code": "PSDLF",
@@ -1852,7 +1878,7 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "XRAY|Day|2027-01-28|2027-01-30",
    "code": "XRAY",
@@ -1865,7 +1891,7 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSPB|Day|2027-01-29|2027-01-30",
    "code": "CSSPB",
@@ -1878,7 +1904,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "RTT|Day|2027-01-29|2027-01-31",
    "code": "RTT",
@@ -1891,7 +1917,7 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "OBSE|Day|2027-01-30|2027-01-31",
    "code": "OBSE",
@@ -1901,10 +1927,10 @@
    "start": "2027-01-30",
    "end": "2027-01-31",
    "remarks": "Weekend Express",
-   "places": 19
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-01T08:24:00+08:00",
+   "snapshot_at": "2026-12-01T19:59:00+08:00",
    "snapshot_date": "2026-12-01",
    "session": "CSSSV|Day|2027-01-30|2027-01-31",
    "code": "CSSSV",
