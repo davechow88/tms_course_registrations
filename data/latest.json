@@ -1,13 +1,13 @@
 {
- "snapshot_at": "2026-12-29T12:47:00+08:00",
+ "snapshot_at": "2026-12-30T09:23:00+08:00",
  "source": "https://tms.ktree.com.sg/CourseSchedule/Index",
- "count": 160,
- "places_total": 2119,
- "fully_booked": 12,
+ "count": 156,
+ "places_total": 2107,
+ "fully_booked": 10,
  "rows": [
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "HSIS|Day|2026-12-28|2026-12-31",
    "code": "HSIS",
    "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
@@ -19,86 +19,8 @@
    "places": 5
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PRSF|Day|2026-12-28|2026-12-30",
-   "code": "PRSF",
-   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "remarks": "-",
-   "places": 3
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PSDLF|Day|2026-12-28|2026-12-30",
-   "code": "PSDLF",
-   "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
-   "level": "Security Supervisor Courses (SS)",
-   "timing": "Day",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "remarks": "-",
-   "places": 3
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "XRAY|Day|2026-12-28|2026-12-30",
-   "code": "XRAY",
-   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "remarks": "Express",
-   "places": 0
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "OBSE|Day|2026-12-28|2026-12-30",
-   "code": "OBSE",
-   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "remarks": "-",
-   "places": 4
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PRSF|Day|2026-12-29|2026-12-31",
-   "code": "PRSF",
-   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
-   "start": "2026-12-29",
-   "end": "2026-12-31",
-   "remarks": "-",
-   "places": 0
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "CCTC|Day|2026-12-29|2026-12-31",
-   "code": "CCTC",
-   "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2026-12-29",
-   "end": "2026-12-31",
-   "remarks": "-",
-   "places": 1
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2026-12-29|2026-12-31",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -110,8 +32,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2026-12-29|2026-12-31",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -120,24 +42,37 @@
    "start": "2026-12-29",
    "end": "2026-12-31",
    "remarks": "Express",
-   "places": 6
+   "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PPPS|Day|2026-12-30|2026-12-31",
-   "code": "PPPS",
-   "course": "Executive Protection (Provide People Protection Services)(PPPS)",
-   "level": "Events Security Courses",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PRSF|Day|2026-12-29|2026-12-31",
+   "code": "PRSF",
+   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
+   "level": "Senior Security Officer Courses (SSO)",
    "timing": "Day",
-   "start": "2026-12-30",
+   "start": "2026-12-29",
    "end": "2026-12-31",
    "remarks": "-",
-   "places": 18
+   "places": 5
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "CCTC|Day|2026-12-29|2026-12-31",
+   "code": "CCTC",
+   "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "remarks": "-",
+   "places": 4
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2026-12-30|2026-12-31",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -149,8 +84,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2026-12-30|2027-01-02",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -162,8 +97,21 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PPPS|Day|2026-12-30|2026-12-31",
+   "code": "PPPS",
+   "course": "Executive Protection (Provide People Protection Services)(PPPS)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "remarks": "-",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-01-02|2027-01-03",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -175,8 +123,8 @@
    "places": 17
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PMRDCCC|Day|2027-01-02|2027-01-03",
    "code": "PMRDCCC",
    "course": "PWM-Security: Incident Response (Perform Monitoring and Reporting Duties at Central Command Centre)(PMRDCCC)",
@@ -188,8 +136,8 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-03|2027-01-04",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -201,21 +149,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PI|Day|2027-01-04|2027-01-08",
-   "code": "PI",
-   "course": "Information Collection (Perform Investigation Activities in Compliance with Legal Requirements)(PI)",
-   "level": "Private Investigation",
-   "timing": "Day",
-   "start": "2027-01-04",
-   "end": "2027-01-08",
-   "remarks": "-",
-   "places": 17
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-04|2027-01-06",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -227,8 +162,21 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PI|Day|2027-01-04|2027-01-08",
+   "code": "PI",
+   "course": "Information Collection (Perform Investigation Activities in Compliance with Legal Requirements)(PI)",
+   "level": "Private Investigation",
+   "timing": "Day",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "remarks": "-",
+   "places": 17
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "ISP|Day|2027-01-04|2027-01-06",
    "code": "ISP",
    "course": "PWM-Security: Capability Development (Induct Security Personnel)(ISP)",
@@ -240,8 +188,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CCTC|Day|2027-01-04|2027-01-06",
    "code": "CCTC",
    "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
@@ -250,11 +198,11 @@
    "start": "2027-01-04",
    "end": "2027-01-06",
    "remarks": "-",
-   "places": 9
+   "places": 8
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2027-01-04|2027-01-07",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -266,8 +214,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "HSIS|Evening|2027-01-04|2027-01-09",
    "code": "HSIS",
    "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
@@ -279,8 +227,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-04|2027-01-06",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -292,8 +240,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-01-04|2027-01-05",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -305,21 +253,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "HSIS|Day|2027-01-05|2027-01-08",
-   "code": "HSIS",
-   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-01-05",
-   "end": "2027-01-08",
-   "remarks": "-",
-   "places": 16
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-05|2027-01-07",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -331,8 +266,21 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "HSIS|Day|2027-01-05|2027-01-08",
+   "code": "HSIS",
+   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2027-01-05",
+   "end": "2027-01-08",
+   "remarks": "-",
+   "places": 15
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-05|2027-01-07",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -344,8 +292,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-06|2027-01-08",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -354,11 +302,11 @@
    "start": "2027-01-06",
    "end": "2027-01-08",
    "remarks": "-",
-   "places": 12
+   "places": 7
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-06|2027-01-08",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -367,11 +315,11 @@
    "start": "2027-01-06",
    "end": "2027-01-08",
    "remarks": "-",
-   "places": 4
+   "places": 2
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PAPP|Day|2027-01-06|2027-01-08",
    "code": "PAPP",
    "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
@@ -383,34 +331,8 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "XRAY|Day|2027-01-07|2027-01-09",
-   "code": "XRAY",
-   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-07",
-   "end": "2027-01-09",
-   "remarks": "Express",
-   "places": 10
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PRSF|Day|2027-01-07|2027-01-09",
-   "code": "PRSF",
-   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
-   "start": "2027-01-07",
-   "end": "2027-01-09",
-   "remarks": "-",
-   "places": 2
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "AASR|Day|2027-01-07|2027-01-09",
    "code": "AASR",
    "course": "PWM-Security: Security Risk Analysis (Assess and Address Security Risks)(AASR)",
@@ -422,8 +344,34 @@
    "places": 7
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "XRAY|Day|2027-01-07|2027-01-09",
+   "code": "XRAY",
+   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "remarks": "Express",
+   "places": 10
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PRSF|Day|2027-01-07|2027-01-09",
+   "code": "PRSF",
+   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
+   "level": "Senior Security Officer Courses (SSO)",
+   "timing": "Day",
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "remarks": "-",
+   "places": 1
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-01-07|2027-01-09",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -435,8 +383,8 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-08|2027-01-10",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -448,8 +396,8 @@
    "places": 0
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-08|2027-01-10",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -461,8 +409,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "IIMP|Day|2027-01-08|2027-01-08",
    "code": "IIMP",
    "course": "Implement Incident Management Process (IIMP)",
@@ -474,8 +422,8 @@
    "places": 6
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSSV|Day|2027-01-09|2027-01-10",
    "code": "CSSSV",
    "course": "Security Screening Management (Conduct Security Screening and Search of Vehicles)(CSSSV)",
@@ -487,8 +435,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-01-09|2027-01-10",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -500,8 +448,8 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "XRAY|Day|2027-01-11|2027-01-13",
    "code": "XRAY",
    "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
@@ -513,8 +461,8 @@
    "places": 10
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PAPP|Day|2027-01-11|2027-01-13",
    "code": "PAPP",
    "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
@@ -526,21 +474,8 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PSDLF|Day|2027-01-11|2027-01-13",
-   "code": "PSDLF",
-   "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
-   "level": "Security Supervisor Courses (SS)",
-   "timing": "Day",
-   "start": "2027-01-11",
-   "end": "2027-01-13",
-   "remarks": "-",
-   "places": 16
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PMRDCCC|Day|2027-01-11|2027-01-12",
    "code": "PMRDCCC",
    "course": "PWM-Security: Incident Response (Perform Monitoring and Reporting Duties at Central Command Centre)(PMRDCCC)",
@@ -552,8 +487,21 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PSDLF|Day|2027-01-11|2027-01-13",
+   "code": "PSDLF",
+   "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
+   "level": "Security Supervisor Courses (SS)",
+   "timing": "Day",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "remarks": "-",
+   "places": 16
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-11|2027-01-13",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -565,8 +513,8 @@
    "places": 4
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2027-01-11|2027-01-13",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -578,8 +526,8 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Evening|2027-01-12|2027-01-16",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -591,8 +539,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-01-12|2027-01-14",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -604,8 +552,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-12|2027-01-14",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -617,21 +565,8 @@
    "places": 2
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "MDCTB|Day|2027-01-13|2027-01-15",
-   "code": "MDCTB",
-   "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
-   "start": "2027-01-13",
-   "end": "2027-01-15",
-   "remarks": "-",
-   "places": 16
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-13|2027-01-15",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -643,21 +578,21 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "HSIS|Day|2027-01-14|2027-01-16",
-   "code": "HSIS",
-   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
-   "level": "Basic Security Officer Courses (SO)",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "MDCTB|Day|2027-01-13|2027-01-15",
+   "code": "MDCTB",
+   "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
+   "level": "Senior Security Officer Courses (SSO)",
    "timing": "Day",
-   "start": "2027-01-14",
-   "end": "2027-01-16",
-   "remarks": "Express",
+   "start": "2027-01-13",
+   "end": "2027-01-15",
+   "remarks": "-",
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "SUP|Day|2027-01-14|2027-01-16",
    "code": "SUP",
    "course": "PWM-Security: Guard and Patrol (Supervise Security Officers)(SUP)",
@@ -669,21 +604,8 @@
    "places": 6
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "DSE|Day|2027-01-14|2027-01-16",
-   "code": "DSE",
-   "course": "PWM-Security: Access Control Management (Deploy Security Equipment)(DSE)",
-   "level": "Senior Security Supervisor Courses (SSS)",
-   "timing": "Day",
-   "start": "2027-01-14",
-   "end": "2027-01-16",
-   "remarks": "-",
-   "places": 5
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CCTC|Day|2027-01-14|2027-01-16",
    "code": "CCTC",
    "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
@@ -695,8 +617,34 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "DSE|Day|2027-01-14|2027-01-16",
+   "code": "DSE",
+   "course": "PWM-Security: Access Control Management (Deploy Security Equipment)(DSE)",
+   "level": "Senior Security Supervisor Courses (SSS)",
+   "timing": "Day",
+   "start": "2027-01-14",
+   "end": "2027-01-16",
+   "remarks": "-",
+   "places": 5
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "HSIS|Day|2027-01-14|2027-01-16",
+   "code": "HSIS",
+   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2027-01-14",
+   "end": "2027-01-16",
+   "remarks": "Express",
+   "places": 16
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-01-15|2027-01-16",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -708,21 +656,8 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PRSF|Day|2027-01-16|2027-01-17",
-   "code": "PRSF",
-   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "remarks": "Weekend Express",
-   "places": 9
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PPPS|Day|2027-01-16|2027-01-17",
    "code": "PPPS",
    "course": "Executive Protection (Provide People Protection Services)(PPPS)",
@@ -734,8 +669,21 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PRSF|Day|2027-01-16|2027-01-17",
+   "code": "PRSF",
+   "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
+   "level": "Senior Security Officer Courses (SSO)",
+   "timing": "Day",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "remarks": "Weekend Express",
+   "places": 9
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "ISP|Day|2027-01-18|2027-01-20",
    "code": "ISP",
    "course": "PWM-Security: Capability Development (Induct Security Personnel)(ISP)",
@@ -747,60 +695,8 @@
    "places": 17
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "CSSPB|Day|2027-01-18|2027-01-19",
-   "code": "CSSPB",
-   "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-18",
-   "end": "2027-01-19",
-   "remarks": "-",
-   "places": 17
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "XRAY|Day|2027-01-18|2027-01-20",
-   "code": "XRAY",
-   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-18",
-   "end": "2027-01-20",
-   "remarks": "Express",
-   "places": 12
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PGPS,OBSE|Day|2027-01-18|2027-01-21",
-   "code": "PGPS,OBSE",
-   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-01-18",
-   "end": "2027-01-21",
-   "remarks": "-",
-   "places": 12
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PGPS,OBSE|Evening|2027-01-18|2027-01-23",
-   "code": "PGPS,OBSE",
-   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Evening",
-   "start": "2027-01-18",
-   "end": "2027-01-23",
-   "remarks": "Evening Class",
-   "places": 13
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-01-18|2027-01-20",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -812,21 +708,60 @@
    "places": 17
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "OBSE|Day|2027-01-19|2027-01-21",
-   "code": "OBSE",
-   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "CSSPB|Day|2027-01-18|2027-01-19",
+   "code": "CSSPB",
+   "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
+   "level": "Events Security Courses",
    "timing": "Day",
-   "start": "2027-01-19",
-   "end": "2027-01-21",
+   "start": "2027-01-18",
+   "end": "2027-01-19",
    "remarks": "-",
+   "places": 17
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "XRAY|Day|2027-01-18|2027-01-20",
+   "code": "XRAY",
+   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-18",
+   "end": "2027-01-20",
+   "remarks": "Express",
+   "places": 12
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PGPS,OBSE|Evening|2027-01-18|2027-01-23",
+   "code": "PGPS,OBSE",
+   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Evening",
+   "start": "2027-01-18",
+   "end": "2027-01-23",
+   "remarks": "Evening Class",
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PGPS,OBSE|Day|2027-01-18|2027-01-21",
+   "code": "PGPS,OBSE",
+   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2027-01-18",
+   "end": "2027-01-21",
+   "remarks": "-",
+   "places": 11
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-01-19|2027-01-20",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -838,34 +773,21 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "CCTC|Day|2027-01-20|2027-01-22",
-   "code": "CCTC",
-   "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
-   "level": "Events Security Courses",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "OBSE|Day|2027-01-19|2027-01-21",
+   "code": "OBSE",
+   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
    "timing": "Day",
-   "start": "2027-01-20",
-   "end": "2027-01-22",
+   "start": "2027-01-19",
+   "end": "2027-01-21",
    "remarks": "-",
-   "places": 18
+   "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PAPP|Day|2027-01-20|2027-01-22",
-   "code": "PAPP",
-   "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-20",
-   "end": "2027-01-22",
-   "remarks": "-",
-   "places": 18
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MRSO|Day|2027-01-20|2027-01-22",
    "code": "MRSO",
    "course": "PWM-Security: Manpower Planning (Monitor and Review Security Operations)(MRSO)",
@@ -877,8 +799,47 @@
    "places": 4
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "CCTC|Day|2027-01-20|2027-01-22",
+   "code": "CCTC",
+   "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "remarks": "-",
+   "places": 18
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PAPP|Day|2027-01-20|2027-01-22",
+   "code": "PAPP",
+   "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "remarks": "-",
+   "places": 18
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "OBSE|Day|2027-01-21|2027-01-23",
+   "code": "OBSE",
+   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2027-01-21",
+   "end": "2027-01-23",
+   "remarks": "-",
+   "places": 13
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-21|2027-01-23",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -890,21 +851,8 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "OBSE|Day|2027-01-21|2027-01-23",
-   "code": "OBSE",
-   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-01-21",
-   "end": "2027-01-23",
-   "remarks": "-",
-   "places": 14
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "HSIS|Day|2027-01-21|2027-01-24",
    "code": "HSIS",
    "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
@@ -913,11 +861,11 @@
    "start": "2027-01-21",
    "end": "2027-01-24",
    "remarks": "-",
-   "places": 15
+   "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "COBD|Day|2027-01-22|2027-01-23",
    "code": "COBD",
    "course": "PWM-Security: Manpower Planning (Conduct Operation Briefing and Debriefing)(COBD)",
@@ -929,8 +877,8 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-01-23|2027-01-24",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -942,8 +890,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-01-23|2027-01-24",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -952,50 +900,11 @@
    "start": "2027-01-23",
    "end": "2027-01-24",
    "remarks": "Weekend Express",
-   "places": 18
+   "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "HSIS|Day|2027-01-25|2027-01-27",
-   "code": "HSIS",
-   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-01-25",
-   "end": "2027-01-27",
-   "remarks": "Express",
-   "places": 18
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PAPP|Day|2027-01-25|2027-01-27",
-   "code": "PAPP",
-   "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-25",
-   "end": "2027-01-27",
-   "remarks": "-",
-   "places": 19
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "CCTC|Day|2027-01-25|2027-01-27",
-   "code": "CCTC",
-   "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-25",
-   "end": "2027-01-27",
-   "remarks": "-",
-   "places": 18
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-25|2027-01-27",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1007,8 +916,47 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "HSIS|Day|2027-01-25|2027-01-27",
+   "code": "HSIS",
+   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "remarks": "Express",
+   "places": 18
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "CCTC|Day|2027-01-25|2027-01-27",
+   "code": "CCTC",
+   "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "remarks": "-",
+   "places": 18
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PAPP|Day|2027-01-25|2027-01-27",
+   "code": "PAPP",
+   "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "remarks": "-",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "SUP|Day|2027-01-25|2027-01-27",
    "code": "SUP",
    "course": "PWM-Security: Guard and Patrol (Supervise Security Officers)(SUP)",
@@ -1020,8 +968,8 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PHVSS|Day|2027-01-25|2027-01-28",
    "code": "PHVSS",
    "course": "Provide Hospitality and Venues Safety and Security (PHVSS)",
@@ -1033,8 +981,8 @@
    "places": 8
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2027-01-26|2027-01-28",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -1046,8 +994,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-26|2027-01-28",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1059,8 +1007,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-01-27|2027-01-29",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1069,37 +1017,11 @@
    "start": "2027-01-27",
    "end": "2027-01-29",
    "remarks": "-",
-   "places": 3
+   "places": 2
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PSDLF|Day|2027-01-28|2027-01-30",
-   "code": "PSDLF",
-   "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
-   "level": "Security Supervisor Courses (SS)",
-   "timing": "Day",
-   "start": "2027-01-28",
-   "end": "2027-01-30",
-   "remarks": "-",
-   "places": 15
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "XRAY|Day|2027-01-28|2027-01-30",
-   "code": "XRAY",
-   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
-   "level": "Events Security Courses",
-   "timing": "Day",
-   "start": "2027-01-28",
-   "end": "2027-01-30",
-   "remarks": "Express",
-   "places": 12
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-28|2027-01-30",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1111,8 +1033,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-01-28|2027-01-30",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -1124,21 +1046,34 @@
    "places": 16
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "RTT|Day|2027-01-29|2027-01-31",
-   "code": "RTT",
-   "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
-   "level": "Basic Security Officer Courses (SO)",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PSDLF|Day|2027-01-28|2027-01-30",
+   "code": "PSDLF",
+   "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
+   "level": "Security Supervisor Courses (SS)",
    "timing": "Day",
-   "start": "2027-01-29",
-   "end": "2027-01-31",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
    "remarks": "-",
-   "places": 17
+   "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "XRAY|Day|2027-01-28|2027-01-30",
+   "code": "XRAY",
+   "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "remarks": "Express",
+   "places": 12
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-01-29|2027-01-30",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -1150,8 +1085,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PPPS|Day|2027-01-29|2027-01-30",
    "code": "PPPS",
    "course": "Executive Protection (Provide People Protection Services)(PPPS)",
@@ -1163,21 +1098,21 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "CSSSV|Day|2027-01-30|2027-01-31",
-   "code": "CSSSV",
-   "course": "Security Screening Management (Conduct Security Screening and Search of Vehicles)(CSSSV)",
-   "level": "Events Security Courses",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "RTT|Day|2027-01-29|2027-01-31",
+   "code": "RTT",
+   "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
+   "level": "Basic Security Officer Courses (SO)",
    "timing": "Day",
-   "start": "2027-01-30",
+   "start": "2027-01-29",
    "end": "2027-01-31",
-   "remarks": "Weekend Express",
-   "places": 19
+   "remarks": "-",
+   "places": 17
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-01-30|2027-01-31",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1189,8 +1124,21 @@
    "places": 11
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "CSSSV|Day|2027-01-30|2027-01-31",
+   "code": "CSSSV",
+   "course": "Security Screening Management (Conduct Security Screening and Search of Vehicles)(CSSSV)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "remarks": "Weekend Express",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2027-02-01|2027-02-04",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -1202,8 +1150,8 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-02-01|2027-02-03",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1215,8 +1163,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-02-01|2027-02-03",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -1228,8 +1176,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "ISP|Day|2027-02-01|2027-02-03",
    "code": "ISP",
    "course": "PWM-Security: Capability Development (Induct Security Personnel)(ISP)",
@@ -1241,8 +1189,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "XRAY|Day|2027-02-01|2027-02-03",
    "code": "XRAY",
    "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
@@ -1254,8 +1202,8 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PAPP|Day|2027-02-01|2027-02-03",
    "code": "PAPP",
    "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
@@ -1267,8 +1215,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PHVSS|Day|2027-02-01|2027-02-04",
    "code": "PHVSS",
    "course": "Provide Hospitality and Venues Safety and Security (PHVSS)",
@@ -1280,8 +1228,8 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MRSO|Day|2027-02-02|2027-02-04",
    "code": "MRSO",
    "course": "PWM-Security: Manpower Planning (Monitor and Review Security Operations)(MRSO)",
@@ -1293,8 +1241,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "HSIS|Day|2027-02-02|2027-02-05",
    "code": "HSIS",
    "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
@@ -1306,8 +1254,8 @@
    "places": 18
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-03|2027-02-05",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1319,8 +1267,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CCTC|Day|2027-02-03|2027-02-05",
    "code": "CCTC",
    "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
@@ -1332,8 +1280,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-02-04|2027-02-05",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -1345,8 +1293,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-02-04|2027-02-05",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -1358,8 +1306,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "IIMP|Day|2027-02-05|2027-02-05",
    "code": "IIMP",
    "course": "Implement Incident Management Process (IIMP)",
@@ -1371,8 +1319,8 @@
    "places": 9
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CCTC|Day|2027-02-09|2027-02-11",
    "code": "CCTC",
    "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
@@ -1384,34 +1332,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "RTT|Evening|2027-02-09|2027-02-13",
-   "code": "RTT",
-   "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Evening",
-   "start": "2027-02-09",
-   "end": "2027-02-13",
-   "remarks": "Evening Class",
-   "places": 14
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PMRDCCC|Day|2027-02-09|2027-02-10",
-   "code": "PMRDCCC",
-   "course": "PWM-Security: Incident Response (Perform Monitoring and Reporting Duties at Central Command Centre)(PMRDCCC)",
-   "level": "Senior Security Supervisor Courses (SSS)",
-   "timing": "Day",
-   "start": "2027-02-09",
-   "end": "2027-02-10",
-   "remarks": "-",
-   "places": 15
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PSDLF|Day|2027-02-09|2027-02-11",
    "code": "PSDLF",
    "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
@@ -1423,8 +1345,34 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "RTT|Evening|2027-02-09|2027-02-13",
+   "code": "RTT",
+   "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Evening",
+   "start": "2027-02-09",
+   "end": "2027-02-13",
+   "remarks": "Evening Class",
+   "places": 14
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PMRDCCC|Day|2027-02-09|2027-02-10",
+   "code": "PMRDCCC",
+   "course": "PWM-Security: Incident Response (Perform Monitoring and Reporting Duties at Central Command Centre)(PMRDCCC)",
+   "level": "Senior Security Supervisor Courses (SSS)",
+   "timing": "Day",
+   "start": "2027-02-09",
+   "end": "2027-02-10",
+   "remarks": "-",
+   "places": 15
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-09|2027-02-11",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1436,21 +1384,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "HSIS|Day|2027-02-09|2027-02-11",
-   "code": "HSIS",
-   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-02-09",
-   "end": "2027-02-11",
-   "remarks": "Express",
-   "places": 19
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-02-09|2027-02-11",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1462,8 +1397,21 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "HSIS|Day|2027-02-09|2027-02-11",
+   "code": "HSIS",
+   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Day",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "remarks": "Express",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2027-02-10|2027-02-12",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -1475,8 +1423,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PAPP|Day|2027-02-10|2027-02-12",
    "code": "PAPP",
    "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
@@ -1488,8 +1436,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "XRAY|Day|2027-02-10|2027-02-12",
    "code": "XRAY",
    "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
@@ -1501,8 +1449,8 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-02-11|2027-02-13",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1514,8 +1462,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-11|2027-02-13",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1527,21 +1475,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "MDCTB|Day|2027-02-12|2027-02-13",
-   "code": "MDCTB",
-   "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
-   "start": "2027-02-12",
-   "end": "2027-02-13",
-   "remarks": "Express",
-   "places": 19
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "SUP|Day|2027-02-12|2027-02-14",
    "code": "SUP",
    "course": "PWM-Security: Guard and Patrol (Supervise Security Officers)(SUP)",
@@ -1553,8 +1488,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-02-12|2027-02-14",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -1566,8 +1501,21 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "MDCTB|Day|2027-02-12|2027-02-13",
+   "code": "MDCTB",
+   "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
+   "level": "Senior Security Officer Courses (SSO)",
+   "timing": "Day",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "remarks": "Express",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-02-13|2027-02-14",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -1579,8 +1527,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSSV|Day|2027-02-13|2027-02-14",
    "code": "CSSSV",
    "course": "Security Screening Management (Conduct Security Screening and Search of Vehicles)(CSSSV)",
@@ -1592,8 +1540,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PI|Day|2027-02-15|2027-02-19",
    "code": "PI",
    "course": "Information Collection (Perform Investigation Activities in Compliance with Legal Requirements)(PI)",
@@ -1605,21 +1553,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "DSE|Day|2027-02-15|2027-02-17",
-   "code": "DSE",
-   "course": "PWM-Security: Access Control Management (Deploy Security Equipment)(DSE)",
-   "level": "Senior Security Supervisor Courses (SSS)",
-   "timing": "Day",
-   "start": "2027-02-15",
-   "end": "2027-02-17",
-   "remarks": "-",
-   "places": 14
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-02-15|2027-02-16",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -1631,8 +1566,21 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "DSE|Day|2027-02-15|2027-02-17",
+   "code": "DSE",
+   "course": "PWM-Security: Access Control Management (Deploy Security Equipment)(DSE)",
+   "level": "Senior Security Supervisor Courses (SSS)",
+   "timing": "Day",
+   "start": "2027-02-15",
+   "end": "2027-02-17",
+   "remarks": "-",
+   "places": 14
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "XRAY|Day|2027-02-15|2027-02-17",
    "code": "XRAY",
    "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
@@ -1644,21 +1592,8 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "HSIS|Evening|2027-02-15|2027-02-20",
-   "code": "HSIS",
-   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Evening",
-   "start": "2027-02-15",
-   "end": "2027-02-20",
-   "remarks": "Evening Class",
-   "places": 15
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "ISP|Day|2027-02-15|2027-02-17",
    "code": "ISP",
    "course": "PWM-Security: Capability Development (Induct Security Personnel)(ISP)",
@@ -1670,8 +1605,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "HSIS|Day|2027-02-15|2027-02-18",
    "code": "HSIS",
    "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
@@ -1683,8 +1618,21 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "HSIS|Evening|2027-02-15|2027-02-20",
+   "code": "HSIS",
+   "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Evening",
+   "start": "2027-02-15",
+   "end": "2027-02-20",
+   "remarks": "Evening Class",
+   "places": 15
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-02-16|2027-02-18",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1696,8 +1644,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-16|2027-02-18",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1709,8 +1657,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PGPS,OBSE|Day|2027-02-17|2027-02-20",
    "code": "PGPS,OBSE",
    "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
@@ -1722,8 +1670,8 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-02-17|2027-02-19",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -1735,8 +1683,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PAPP|Day|2027-02-17|2027-02-19",
    "code": "PAPP",
    "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
@@ -1748,8 +1696,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "AASR|Day|2027-02-18|2027-02-20",
    "code": "AASR",
    "course": "PWM-Security: Security Risk Analysis (Assess and Address Security Risks)(AASR)",
@@ -1761,8 +1709,8 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-02-19|2027-02-21",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -1774,8 +1722,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "COBD|Day|2027-02-19|2027-02-20",
    "code": "COBD",
    "course": "PWM-Security: Manpower Planning (Conduct Operation Briefing and Debriefing)(COBD)",
@@ -1787,8 +1735,8 @@
    "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CCTC|Day|2027-02-19|2027-02-21",
    "code": "CCTC",
    "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
@@ -1800,8 +1748,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PPPS|Day|2027-02-20|2027-02-21",
    "code": "PPPS",
    "course": "Executive Protection (Provide People Protection Services)(PPPS)",
@@ -1813,21 +1761,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "OBSE|Day|2027-02-20|2027-02-21",
-   "code": "OBSE",
-   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-02-20",
-   "end": "2027-02-21",
-   "remarks": "Weekend Express",
-   "places": 14
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-20|2027-02-21",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1839,34 +1774,21 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PGPS,OBSE|Evening|2027-02-22|2027-02-27",
-   "code": "PGPS,OBSE",
-   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "OBSE|Day|2027-02-20|2027-02-21",
+   "code": "OBSE",
+   "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
    "level": "Basic Security Officer Courses (SO)",
-   "timing": "Evening",
-   "start": "2027-02-22",
-   "end": "2027-02-27",
-   "remarks": "Evening Class",
+   "timing": "Day",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "remarks": "Weekend Express",
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PGPS,OBSE|Day|2027-02-22|2027-02-25",
-   "code": "PGPS,OBSE",
-   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
-   "level": "Basic Security Officer Courses (SO)",
-   "timing": "Day",
-   "start": "2027-02-22",
-   "end": "2027-02-25",
-   "remarks": "-",
-   "places": 15
-  },
-  {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-02-22|2027-02-24",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -1878,34 +1800,34 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "MDCTB|Day|2027-02-22|2027-02-24",
-   "code": "MDCTB",
-   "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
-   "level": "Senior Security Officer Courses (SSO)",
-   "timing": "Day",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PGPS,OBSE|Evening|2027-02-22|2027-02-27",
+   "code": "PGPS,OBSE",
+   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
+   "timing": "Evening",
    "start": "2027-02-22",
-   "end": "2027-02-24",
-   "remarks": "-",
-   "places": 19
+   "end": "2027-02-27",
+   "remarks": "Evening Class",
+   "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
-   "session": "PAPP|Day|2027-02-22|2027-02-24",
-   "code": "PAPP",
-   "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
-   "level": "Events Security Courses",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PGPS,OBSE|Day|2027-02-22|2027-02-25",
+   "code": "PGPS,OBSE",
+   "course": "PWM-Security: Guard and Patrol, Access Control Management (Provide Guard and Patrol Services And Operate Basic Security Equipment)(PGPS,OBSE)",
+   "level": "Basic Security Officer Courses (SO)",
    "timing": "Day",
    "start": "2027-02-22",
-   "end": "2027-02-24",
+   "end": "2027-02-25",
    "remarks": "-",
-   "places": 19
+   "places": 15
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CSSPB|Day|2027-02-22|2027-02-23",
    "code": "CSSPB",
    "course": "Security Screening Management (Conduct Security Screening of Person and Bag)(CSSPB)",
@@ -1917,8 +1839,34 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "PAPP|Day|2027-02-22|2027-02-24",
+   "code": "PAPP",
+   "course": "Deterrence (Perform Security Duties at Protected Areas and Protected Places)(PAPP)",
+   "level": "Events Security Courses",
+   "timing": "Day",
+   "start": "2027-02-22",
+   "end": "2027-02-24",
+   "remarks": "-",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
+   "session": "MDCTB|Day|2027-02-22|2027-02-24",
+   "code": "MDCTB",
+   "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
+   "level": "Senior Security Officer Courses (SSO)",
+   "timing": "Day",
+   "start": "2027-02-22",
+   "end": "2027-02-24",
+   "remarks": "-",
+   "places": 19
+  },
+  {
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PSDLF|Day|2027-02-22|2027-02-24",
    "code": "PSDLF",
    "course": "PWM-Security: Security Operation Compliance (Perform Supervisory Duties within Legal Framework)(PSDLF)",
@@ -1930,8 +1878,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "HSIS|Day|2027-02-23|2027-02-25",
    "code": "HSIS",
    "course": "PWM-Security: Incident Response (Handle Security Incidents and Services)(HSIS)",
@@ -1943,8 +1891,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-23|2027-02-25",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -1953,11 +1901,11 @@
    "start": "2027-02-23",
    "end": "2027-02-25",
    "remarks": "-",
-   "places": 14
+   "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "XRAY|Day|2027-02-24|2027-02-26",
    "code": "XRAY",
    "course": "Security Screening Management (Conduct Security Screening Using X-Ray Machine)(XRAY)",
@@ -1969,8 +1917,8 @@
    "places": 12
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "CCTC|Day|2027-02-24|2027-02-26",
    "code": "CCTC",
    "course": "Crowd and Traffic Control Management (Conduct Crowd and Traffic Control)(CCTC)",
@@ -1982,8 +1930,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PPPS|Day|2027-02-25|2027-02-26",
    "code": "PPPS",
    "course": "Executive Protection (Provide People Protection Services)(PPPS)",
@@ -1995,8 +1943,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "SUP|Day|2027-02-25|2027-02-27",
    "code": "SUP",
    "course": "PWM-Security: Guard and Patrol (Supervise Security Officers)(SUP)",
@@ -2008,8 +1956,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PRSF|Day|2027-02-25|2027-02-27",
    "code": "PRSF",
    "course": "PWM-Security: Security Surveillance Management (Perform Remote Surveillance Function)(PRSF)",
@@ -2021,8 +1969,8 @@
    "places": 13
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "OBSE|Day|2027-02-25|2027-02-27",
    "code": "OBSE",
    "course": "PWM-Security: Access Control Management (Operate Basic Security Equipment)(OBSE)",
@@ -2034,8 +1982,8 @@
    "places": 14
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "RTT|Day|2027-02-26|2027-02-27",
    "code": "RTT",
    "course": "PWM-Security: Threat Observation (Recognise Terrorist Threats)(RTT)",
@@ -2047,8 +1995,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PPPS|Day|2027-02-26|2027-02-27",
    "code": "PPPS",
    "course": "Executive Protection (Provide People Protection Services)(PPPS)",
@@ -2060,8 +2008,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "MDCTB|Day|2027-02-27|2027-02-28",
    "code": "MDCTB",
    "course": "PWM-Security: Deterrence (Manage Disorderly Conduct & Threatening Behavior)(MDCTB)",
@@ -2073,8 +2021,8 @@
    "places": 19
   },
   {
-   "snapshot_at": "2026-12-29T12:47:00+08:00",
-   "snapshot_date": "2026-12-29",
+   "snapshot_at": "2026-12-30T09:23:00+08:00",
+   "snapshot_date": "2026-12-30",
    "session": "PMRDCCC|Day|2027-02-27|2027-02-28",
    "code": "PMRDCCC",
    "course": "PWM-Security: Incident Response (Perform Monitoring and Reporting Duties at Central Command Centre)(PMRDCCC)",
